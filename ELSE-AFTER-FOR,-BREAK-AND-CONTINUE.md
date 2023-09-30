@@ -1,4 +1,4 @@
-**LEARN "ELSE AFTER FOR, BREAK, CONTINUE"**
+**LEARN "ELSE AFTER FOR, BREAK AND CONTINUE"**
 
 Here's an explanation:
 
