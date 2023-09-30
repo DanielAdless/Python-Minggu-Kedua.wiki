@@ -12,11 +12,15 @@ Sample source code;
 
 2. A break statement is one of the various flow control statements in the Python programming language. This statement is used to stop the execution of loops (such as for or while) suddenly, even if the loop conditions are still met.
 
+Sample source code;
+
 ![fo2](https://github.com/DanielAdless/Python-Minggu-Kedua/assets/145754190/ba13fed0-2b38-4f3c-84a2-e387bb7acf86)
 
 
 
 3. A continuous statement is a flow control statement in the Python programming language. This statement is used to continue loop execution when certain conditions are met, without running the code underneath it in the loop at the time iteration.
+
+Sample source code;
 
 ![fo4](https://github.com/DanielAdless/Python-Minggu-Kedua/assets/145754190/9ec295be-5c73-4a79-951b-a76b72b4b29e)
 
